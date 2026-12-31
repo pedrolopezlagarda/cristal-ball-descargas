@@ -8,11 +8,11 @@ Tu partida y tus ajustes. No salen de tu móvil, salvo en la copia de seguridad 
 
 ## Qué se manda al ranking
 
-Solo si firmas con tus iniciales: esas tres letras, la fase, tus puntos, tus estrellas, tu tiempo, la fecha y un número al azar que distingue tu móvil. Si eres el primero de una fase, también la repetición de esa partida: tus tiros, no la pantalla ni el sonido.
+Solo si firmas con tus iniciales: esas tres letras, la fase, tus puntos, tus estrellas, tu tiempo, la fecha y un número al azar que distingue a tu jugador. Si eres el primero de una fase, también la repetición de esa partida: tus tiros, no la pantalla ni el sonido. Si pasas tu jugador a otro juego o móvil, también un código que caduca a los 10 minutos.
 
 ## Quién lo ve
 
-Cualquiera que juegue ve tus iniciales, tus puntos, tu tiempo y la repetición. El número al azar no se enseña a nadie. No pongas iniciales con las que no quieras que te reconozcan.
+Cualquiera que juegue ve tus iniciales, tu canica, tus puntos, tu tiempo y la repetición. La canica sale del número al azar, que solo recibe otro juego si escribes en él tu código. No pongas iniciales con las que no quieras que te reconozcan.
 
 ## Para qué se usa
 
