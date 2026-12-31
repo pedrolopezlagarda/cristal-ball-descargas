@@ -1,6 +1,6 @@
-# Política de privacidad de Cristal Ball
+# Política de privacidad de Cristal Ball Adventure
 
-Último cambio: 30 de diciembre de 2026. Vale para el juego Cristal Ball para Android.
+Último cambio: 31 de diciembre de 2026. Vale para el juego Cristal Ball Adventure de Google Play. La versión suelta que se baja de GitHub no lleva publicidad ni compras: a ella no le afecta lo que se dice de los anuncios.
 
 ## Qué se guarda en tu móvil
 
@@ -16,7 +16,19 @@ Cualquiera que juegue ve tus iniciales, tus puntos, tu tiempo y la repetición. 
 
 ## Para qué se usa
 
-Solo para el ranking. No hay cuentas, anuncios, compras ni seguimiento, y no se vende nada a nadie.
+Lo del ranking, solo para el ranking. Los datos de la publicidad los usa Google para enseñar y medir los anuncios. Nosotros no vendemos nada a nadie, y no hay cuentas.
+
+## Publicidad
+
+Entre algunas fases sale un anuncio de Google AdMob. Para eso, Google y las empresas de publicidad que trabajan con ella pueden recoger tu dirección de internet (IP), con la que se calcula tu zona aproximada, el identificador de publicidad de tu móvil, datos del aparato y de fallos, y si ves o tocas el anuncio. Google explica cómo los usa en policies.google.com/technologies/partner-sites.
+
+## Tú decides sobre los anuncios
+
+Si vives en Europa, la primera vez te preguntamos si das permiso para anuncios personalizados. Puedes cambiarlo cuando quieras en Ajustes, «Permiso de publicidad». También puedes borrar tu identificador de publicidad en los ajustes de Android.
+
+## Quitar la publicidad
+
+Es un solo pago, y lo cobra Google Play. Nosotros no vemos tu tarjeta ni tus datos de pago: solo sabemos si está comprada. Después ya no se piden anuncios.
 
 ## Dónde está
 
@@ -32,11 +44,11 @@ Escribe al correo de contacto que sale en la ficha del juego en Google Play. Din
 
 ## Permisos
 
-Internet, para el ranking, y vibración. Nada más.
+Internet, para el ranking y los anuncios. Identificador de publicidad, para los anuncios. Compras de Google Play, para quitarlos. Y vibración.
 
 ## Menores
 
-El juego está pensado para mayores de 13 años. No pedimos el nombre, la edad ni el correo a nadie.
+El juego está pensado para mayores de 16 años. No pedimos el nombre, la edad ni el correo a nadie.
 
 ## Dudas
 
